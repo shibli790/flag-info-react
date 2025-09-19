@@ -1,0 +1,14 @@
+.country {
+  border: 2px solid rgb(114, 157, 250);
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+}
+.visited {
+    background-color: rgb(224, 224, 224);
+    color: black;
+}
+.visitedd {
+    background-color: rgb(224, 224, 224);
+    color: black;
+}
